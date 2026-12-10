@@ -1,0 +1,50 @@
+[
+  {
+    "id": 601,
+    "source_url": "https://shop.example.test/wp-content/uploads/2026/02/ida-scaled.jpg",
+    "alt_text": "Ida i messing",
+    "mime_type": "image/jpeg",
+    "media_details": {
+      "width": 2560,
+      "height": 1707,
+      "file": "2026/02/ida-scaled.jpg",
+      "filesize": 412000,
+      "original_image": "ida.jpg",
+      "sizes": {
+        "thumbnail": { "file": "ida-300x300.jpg", "width": 300, "height": 300, "filesize": 18000, "mime_type": "image/jpeg", "source_url": "https://shop.example.test/wp-content/uploads/2026/02/ida-300x300.jpg" },
+        "large": { "file": "ida-1024x683.jpg", "width": 1024, "height": 683, "filesize": 96000, "mime_type": "image/jpeg", "source_url": "https://shop.example.test/wp-content/uploads/2026/02/ida-1024x683.jpg" },
+        "full": { "file": "ida-scaled.jpg", "width": 2560, "height": 1707, "mime_type": "image/jpeg", "source_url": "https://shop.example.test/wp-content/uploads/2026/02/ida-scaled.jpg" }
+      }
+    }
+  },
+  {
+    "id": 602,
+    "source_url": "https://shop.example.test/wp-content/uploads/2026/02/ida-spin.gif",
+    "alt_text": "Ida drejer",
+    "mime_type": "image/gif",
+    "media_details": {
+      "width": 600,
+      "height": 600,
+      "file": "2026/02/ida-spin.gif",
+      "filesize": 240000,
+      "sizes": {
+        "thumbnail": { "file": "ida-spin-300x300.gif", "width": 300, "height": 300, "mime_type": "image/gif", "source_url": "https://shop.example.test/wp-content/uploads/2026/02/ida-spin-300x300.gif" },
+        "full": { "file": "ida-spin.gif", "width": 600, "height": 600, "mime_type": "image/gif", "source_url": "https://shop.example.test/wp-content/uploads/2026/02/ida-spin.gif" }
+      }
+    }
+  },
+  {
+    "id": 603,
+    "source_url": "https://cdn.example.net/uploads/2026/02/ida-detail.jpg",
+    "alt_text": "",
+    "mime_type": "image/jpeg",
+    "media_details": { "width": 800, "height": 600, "file": "2026/02/ida-detail.jpg", "filesize": 70000, "sizes": {} }
+  },
+  {
+    "id": 604,
+    "source_url": "https://shop.example.test/wp-content/uploads/2026/02/bo-diagram.svg",
+    "alt_text": "",
+    "mime_type": "image/svg+xml",
+    "media_details": {}
+  }
+]
