@@ -1,0 +1,46 @@
+{
+  "102": [
+    {
+      "id": 201,
+      "parent_id": 102,
+      "status": "publish",
+      "sku": "BO-40",
+      "price": "450",
+      "regular_price": "450",
+      "sale_price": "",
+      "on_sale": false,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to_gmt": null,
+      "attributes": [{ "id": 2, "name": "Størrelse", "slug": "pa_stoerrelse", "option": "40 cm" }],
+      "manage_stock": true,
+      "stock_quantity": 4,
+      "stock_status": "instock",
+      "backorders": "no",
+      "menu_order": 0,
+      "image": { "id": 604, "src": "https://shop.example.test/wp-content/uploads/2026/02/bo-diagram.svg", "name": "bo-diagram.svg", "alt": "Mål" },
+      "permalink": "https://shop.example.test/lamper/loftlampe-bo/?attribute_pa_stoerrelse=40-cm",
+      "purchasable": true
+    },
+    {
+      "id": 202,
+      "parent_id": 102,
+      "status": "publish",
+      "sku": "BO-60",
+      "price": "650",
+      "regular_price": "650",
+      "sale_price": "",
+      "on_sale": false,
+      "date_on_sale_from_gmt": null,
+      "date_on_sale_to_gmt": null,
+      "attributes": [{ "id": 2, "name": "Størrelse", "slug": "pa_stoerrelse", "option": "60 cm" }],
+      "manage_stock": true,
+      "stock_quantity": 0,
+      "stock_status": "outofstock",
+      "backorders": "no",
+      "menu_order": 1,
+      "image": { "id": 605, "src": "https://shop.example.test/wp-content/uploads/2026/02/bo-60.jpg", "name": "bo-60.jpg", "alt": "" },
+      "permalink": "https://shop.example.test/lamper/loftlampe-bo/?attribute_pa_stoerrelse=60-cm",
+      "purchasable": true
+    }
+  ]
+}

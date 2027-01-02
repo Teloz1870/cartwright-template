@@ -1,0 +1,8 @@
+{
+  "engine": "cartwright",
+  "channel": "next",
+  "ref": "main",
+  "version": "0.0.0-next",
+  "commit": "6dd2bcdefef5b5692bab8d1e53ba25f4c4c4a6c3",
+  "releasedAt": "2027-01-02"
+}
